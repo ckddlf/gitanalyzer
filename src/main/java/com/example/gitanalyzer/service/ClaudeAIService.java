@@ -120,7 +120,6 @@ public class ClaudeAIService {
        
         return Mono.just(mockResponse);
          */
-        // ===== 실제 API 호출 코드 (주석 처리됨) =====
         
         Map<String, Object> requestBody = Map.of(
             "model", model,
